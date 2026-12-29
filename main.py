@@ -3,6 +3,7 @@
 
 Writes one line naming a real song kept on repeat the longest, plus the
 concrete replay detail, to /output/entry.txt (UTF-8, one line, 1-200 chars).
+Revised entry file; entry text unchanged.
 """
 import os
 
